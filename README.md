@@ -249,4 +249,5 @@ This app currently has no user login or per-user data separation. Keep a public 
 
 ## Credits
 
-Personal setup and documentation customized for Naman. Based on the [original DSA Tracker project](https://github.com/Abhinavgupta2025/Dsa-tracker).
+Personal setup and documentation customized for Naman.
+
